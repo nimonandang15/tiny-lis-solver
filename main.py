@@ -1,5 +1,4 @@
-from bisect import*
-import os
+from bisect import*;import os
 f,=os.listdir("/input")
 s=map(int,open("/input/"+f).read().split())
 p=open("/output/"+f[:-2]+"out","w").write
